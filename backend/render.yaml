@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: claude-franchise-backend
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PAYU_MERCHANT_KEY
+        sync: false
+      - key: PAYU_MERCHANT_SALT
+        sync: false
+      - key: PAYU_MODE
+        value: test
+      - key: PAYU_SUCCESS_URL
+        sync: false
+      - key: PAYU_FAILURE_URL
+        sync: false
+      - key: ADMIN_SECRET_KEY
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
